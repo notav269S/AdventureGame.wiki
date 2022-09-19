@@ -1,0 +1,3 @@
+# Welcome to the AdventureGame wiki!
+**The game is currently unnamed hence the title AdventureGame**
+We are working on a game with little to no prompts as all is mixed into one single command that the user enters to do whatever. It has 3 versions for 3 different languages(arguably the most used), Python, C# and Javascript. The Python version is paid the most attention to as it is the most accessible language to code in as compared to the others but essential nonetheless. 
